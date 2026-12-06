@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203833"><title>나의 각성 기록 · 에스테라</title>
+<style>
+:root{--ink:#243630;--muted:#5b645a;--gold:#826735;--paper:#f8f6ed;--line:#cfc7b3;--serif:Batang,"바탕",Georgia,serif;font-family:"Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:var(--paper);word-break:keep-all}*{box-sizing:border-box}body{margin:0}button,a{font:inherit;cursor:pointer}button{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #ac8137;outline-offset:3px}button{border:0}h1,h2,h3,h4,h5,p{margin:0}button[disabled]{opacity:.55;cursor:wait}[hidden]{display:none!important}.bar{max-width:1120px;margin:auto;padding:20px clamp(18px,4vw,50px);display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}.brand{font:19px Georgia,serif;letter-spacing:.16em}.link{background:transparent;color:var(--ink);padding:6px 0;border-bottom:1px solid #988963;font-size:14px}main{max-width:1120px;margin:auto;padding:clamp(24px,5vw,72px) clamp(18px,4vw,50px) 50px}.home{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:center}.plate{background:radial-gradient(circle at 50% 38%,#395449,#203833 65%,#192d29);aspect-ratio:4/4.4;border:6px double #a89665;display:grid;place-items:center;overflow:hidden;position:relative}.plate:after{content:"";position:absolute;inset:14px;border:1px solid #ac97694d}.rose{width:97%;color:#c4ae73}.kicker{font-size:14px;color:var(--gold);letter-spacing:.12em;margin-bottom:16px}h1,h2,h3,h4{font-family:var(--serif)}h1{font-size:clamp(45px,6vw,80px);font-weight:600;letter-spacing:-.07em;line-height:1.2}.lead{line-height:1.9;color:var(--muted);margin:22px 0;max-width:34em}.primary,.secondary{border:1px solid var(--ink);border-radius:3px;padding:12px 21px;line-height:1.4}.primary{background:var(--ink);color:#fffaf0}.primary:hover{background:#365047}.secondary{background:transparent}.meta{font-size:14px;color:var(--muted);margin-top:14px}.page{max-width:700px;margin:auto}.qmeta{display:flex;justify-content:space-between;color:var(--gold);font-size:14px}.track{height:3px;margin:12px 0 26px;background:var(--line)}.track i{height:100%;background:var(--gold);display:block}.question{font-size:clamp(21px,3vw,29px);line-height:1.65;letter-spacing:-.04em}.answers{display:grid;gap:10px;margin:23px 0}.answers button{background:#fffdf6;border:1px solid var(--line);padding:14px 18px;line-height:1.65;text-align:left}.answers button:hover,.answers button[aria-pressed=true]{background:#efe9d7;border-color:var(--gold)}.result-head{padding:clamp(22px,5vw,40px);border:4px double #a69469;background:#203833;color:#fff9e7;text-align:center}.result-head small{color:#decda5}.result-head h2{font-size:clamp(30px,5vw,46px);margin:14px 0;letter-spacing:-.04em}.result-head p{font-size:15px;line-height:1.7}.reading{margin:24px 0}.reading h3,.reading h5{color:var(--gold);font-family:inherit;font-size:14px;line-height:1.5}.reading h4{font-size:clamp(22px,4vw,30px);margin:10px 0}.reading p,dialog p{line-height:1.85;color:var(--muted);margin:8px 0 14px}.moments{padding-left:16px;border-left:2px solid #aa945c;font-family:var(--serif)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.card-preview{width:min(100%,300px);display:block;height:auto;border-radius:3px}.share-block{border-top:1px solid var(--line);margin-top:25px;padding-top:22px}.share-block h3{margin-bottom:14px}.status{font-size:14px;margin-top:12px;color:var(--muted)}dialog{max-width:580px;width:calc(100% - 32px);max-height:82vh;overflow:auto;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:24px}dialog::backdrop{background:#15221dcc}dialog header{display:flex;align-items:center;justify-content:space-between;gap:8px}dialog h3{margin:22px 0 8px}dialog dl{margin:0}dialog dt{font-weight:700}dialog dd{margin:0 0 9px;line-height:1.65;color:var(--muted)}@media(max-width:680px){.home{display:flex;flex-direction:column-reverse;align-items:stretch;gap:26px}.plate{aspect-ratio:2.7}.rose{width:64%}main{padding-top:22px}.bar{padding-block:13px}.home h1 br{display:none}.home .lead{margin:16px 0}.actions button{flex:1 1 auto}}
+dialog{width:min(660px,calc(100% - 24px));max-width:660px}.guide-switch{display:flex;gap:5px;padding:4px;border:1px solid var(--line);margin:18px 0;background:#efece1}.guide-switch button{flex:1;padding:9px 6px;background:transparent;font-weight:600}.guide-switch [aria-pressed=true]{background:var(--ink);color:var(--paper)}.rank-scale{padding:0;list-style:none;margin:18px 0 0}.rank-scale li{display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;gap:10px;padding:9px 10px}.rank-scale li+li{border-top:1px solid #ded9cb}.rank-scale b{font-family:var(--serif);color:#62532e}.rank-name{font-size:15px;line-height:1.5}.rank-track{background:#e4dfcf;height:7px;margin-top:5px}.rank-track i{display:block;height:100%;background:#778679}.is-mine{background:#ede7d3}.is-mine .rank-track i{background:#836c32}.mine{display:inline-block;background:var(--ink);color:white;font:500 12px/1.5 system-ui;padding:1px 6px;vertical-align:middle}.power-group{margin:20px 0 0;border-top:1px solid var(--line);padding-top:14px}.power-group h4{font-size:19px}.power-group>p{font-size:14px;margin:3px 0 9px}.power-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.power-card{min-width:0;border:1px solid var(--line);background:#fffef9;border-radius:5px;overflow:hidden}
+.power-card.is-mine{border-color:var(--card-ink);box-shadow:inset 0 0 0 1px var(--card-ink)}
+.power-card h5{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:9px 15px 10px;background:var(--card-tint);border-top:3px solid var(--card-accent);color:var(--card-ink);font:700 1.18rem/1.4 "Malgun Gothic",system-ui,sans-serif}
+.power-card .power-body{padding:12px 15px 15px}.power-card .power-body p{font-size:1rem;font-weight:400;line-height:1.65;margin:0;color:var(--ink)}
+.power-card dl{margin:11px 0 0;padding-top:9px;border-top:1px solid #e5e0d4}
+.power-card dt{font-size:.875rem;font-weight:700;color:var(--card-ink);line-height:1.5}
+.power-card dd{margin:3px 0 0;font-size:.9375rem;line-height:1.75;color:#454b42}.power-card .ability-name{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+@media(max-width:540px){dialog{padding:17px}.power-grid{grid-template-columns:1fr}}
+.result-summary{padding-bottom:18px}.result-summary h2{font-size:clamp(26px,5vw,36px)}.result-summary p{color:var(--muted);margin-top:7px;font-size:15px}.gift-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gift-box{padding:clamp(16px,3vw,25px);border:1px solid #b4a886;background:#fffdf5}.gift-box h3{font:600 15px/1.4 system-ui;color:#766034}.gift-box strong{display:block;font:700 clamp(23px,4vw,33px)/1.4 var(--serif);margin:8px 0;overflow-wrap:anywhere}.gift-box p{font-size:16px;line-height:1.7;color:var(--muted)}.gift-box.personal{background:#203832;color:#fff9e8}.gift-box.personal h3{color:#e7d5aa}.gift-box.personal p{color:#e5e7d9}@media(max-width:570px){.gift-grid{grid-template-columns:1fr;gap:8px}}
+.result-page .gift-box{background:var(--result-light);border-color:var(--result-accent);border-top:4px solid var(--result-accent)}.result-page .gift-box h3,.result-page .gift-box strong,.result-page .reading h3,.result-page .reading h5,.result-page .result-summary b{color:var(--result-dark)}.result-page .gift-box.personal,.result-page .primary{background:var(--result-dark);border-color:var(--result-dark)}.result-page .gift-box.personal h3{color:var(--result-glow)}.result-page .gift-box.personal strong{color:#fff}.result-page .gift-box.personal p{color:var(--result-light)}.result-page .moments{border-color:var(--result-accent)}
+.scene-title{font-size:clamp(24px,4vw,35px);line-height:1.45;letter-spacing:-.045em}.scene-echo{margin:15px 0 0;border-left:2px solid #ad996b;padding-left:12px;color:var(--muted);font-family:var(--serif);line-height:1.7}.scene-body{font-size:clamp(17px,2.3vw,20px);line-height:1.8;margin:14px 0 20px}
+.card-preview{width:min(100%,510px)}.reading p{line-height:1.9;margin:12px 0 18px}.quiz-page{font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#232d28}.quiz-page .qmeta{font-weight:600;font-size:.9375rem;color:#66552f}.quiz-page .scene-title{font:700 clamp(1.45rem,3.4vw,1.95rem)/1.45 system-ui,"Malgun Gothic",sans-serif;letter-spacing:-.035em}.quiz-page .scene-body{font-size:1.125rem;line-height:1.7;color:#303c35;margin:10px 0 18px}.quiz-page .scene-echo{font-size:1rem;line-height:1.65;font-family:inherit;color:#49534d}.quiz-page .answers{gap:9px;margin:16px 0}.quiz-page .answers button{display:grid;gap:3px;border-radius:5px;border-color:#bfb9a8;padding:12px 17px}.quiz-page .answers strong{font-size:1.125rem;line-height:1.45;font-weight:700;color:#22362e}.quiz-page .answers span{font-size:1rem;line-height:1.5;color:#46524b}.quiz-page .track{margin:9px 0 20px}@media(max-width:540px){.quiz-page .scene-body{font-size:1.0625rem}.quiz-page .answers button{padding:11px 13px}.quiz-page .answers strong{font-size:1.0625rem}}
+.quiz-page .scene-title:focus{outline:none}.quiz-page .scene-title{text-wrap:balance}.quiz-page .answers button{font-family:inherit}.quiz-page .answers span,.quiz-page .scene-body{text-wrap:pretty}.traveler-label{display:block;font-weight:600;margin-bottom:6px}.traveler-label small{font-weight:400;color:var(--muted)}#travelerName{display:block;width:min(100%,19rem);font:inherit;padding:11px 13px;border:1px solid #aaa28e;background:#fffdf6;color:var(--ink);border-radius:3px;margin:0 0 14px}
+.quiz-page .scene-echo{margin:0 0 12px}.quiz-page .scene-body{margin:0 0 20px}.quiz-page .answers button{display:block;min-height:48px;padding:12px 16px;font-size:1.0625rem;font-weight:600;line-height:1.55}.quiz-page .answers{margin-top:14px}
+.quiz-page .qmeta:focus{outline:none}main:has(.quiz-page){padding-top:clamp(16px,2.6vw,30px)}.quiz-page{display:flex;flex-direction:column}
+.quiz-page .scene{background:#fffdf6;border:1px solid #ddd5c1;border-radius:8px;padding:clamp(18px,3vw,26px) clamp(18px,3.4vw,30px);box-shadow:0 1px 0 #e9e3d3,0 10px 24px -18px #4a3d1f55}
+.quiz-page .scene-echo{margin:0 0 12px;padding:0 0 12px;border:0;border-bottom:1px dashed #d8cfb9;font-size:.95rem;color:#7a6a45}
+.quiz-page .scene-body{margin:0;font-size:1.09rem;line-height:1.85;color:#303c35}
+.quiz-page .ask{text-align:center;margin:clamp(26px,4.5vw,40px) 0 clamp(16px,2.6vw,22px)}
+.quiz-page .ask-mark{display:flex;align-items:center;gap:12px;justify-content:center;color:#a08445;font-size:14px;margin-bottom:10px}
+.quiz-page .ask-mark:before,.quiz-page .ask-mark:after{content:"";width:46px;height:1px;background:linear-gradient(90deg,transparent,#c2ad78)}
+.quiz-page .ask-mark:after{transform:scaleX(-1)}
+.quiz-page .scene-title{font-size:clamp(1.35rem,3.2vw,1.8rem);line-height:1.45;color:#1f322b}
+.quiz-page .answers{margin:0;gap:10px}
+.quiz-page .answers button{display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 18px 12px 14px;border:1px solid #cfc7b2;border-radius:8px;background:#fffdf7;font-weight:600;line-height:1.5;transition:background .15s,border-color .15s,transform .15s,box-shadow .15s}
+.quiz-page .answers button:hover{transform:translateY(-1px);box-shadow:0 6px 16px -10px #4a3d1f80;border-color:#a8904f;background:#fbf6e8}
+.quiz-page .answers button[aria-pressed=true]{background:#efe7d0;border-color:var(--gold)}
+.quiz-page .opt-no{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #bba873;color:#7d6630;font:600 13px/1 Georgia,serif;background:#f6f0de;transition:inherit}
+.quiz-page .answers button:hover .opt-no,.quiz-page .answers button[aria-pressed=true] .opt-no{background:var(--ink);border-color:var(--ink);color:#fff6df}
+.quiz-page .opt-text{flex:1;color:#22362e}
+.quiz-page .quiz-foot{margin-top:22px}
+@media(max-width:540px){.quiz-page{min-height:0;justify-content:flex-start}.quiz-page .answers button{gap:11px;padding:11px 13px 11px 11px}.quiz-page .opt-no{width:26px;height:26px}.quiz-page .ask-mark:before,.quiz-page .ask-mark:after{width:30px}}
+@media(prefers-reduced-motion:reduce){.quiz-page .answers button{transition:none}.quiz-page .answers button:hover{transform:none}}
+.analysis{margin:6px 0 22px;display:grid;gap:10px}.analysis>div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--result-accent,var(--gold));border-radius:6px;background:#fffdf6}.analysis dt{font-weight:700;font-size:14px;color:var(--result-dark,var(--gold));padding-top:2px}.analysis dd{margin:0;line-height:1.75;color:#3c4640}.analysis dd b{display:block;font-family:var(--serif);font-size:1.12rem;color:var(--ink);margin-bottom:2px}@media(max-width:540px){.analysis>div{grid-template-columns:1fr;gap:4px}}
+.spread{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:5px}.spread li{display:grid;grid-template-columns:3.2em minmax(0,1fr) 3em;align-items:center;gap:10px;font-size:14px}.spread i{height:7px;border-radius:4px;background:linear-gradient(90deg,var(--result-accent,var(--gold)) var(--w),#e7e1d1 var(--w))}.spread em{font-style:normal;color:var(--muted);text-align:right}
+</style></head><body><header class="bar"><span class="brand">✧ ESTERA</span><button id="guideBtn" class="link">계열과 계위</button></header><main id="app"></main><dialog id="guide"><header><h2>계열과 계위</h2><button id="closeGuide" class="link">닫기</button></header><div id="glossary"></div></dialog><script>
+const ROSE="<svg class=\"rose\" viewBox=\"0 0 480 480\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><g transform=\"translate(240,240)\"><circle r=\"80\" stroke-width=\".8\"/><circle r=\"155\" stroke-width=\".8\"/><circle r=\"160\" stroke-width=\".8\"/><circle r=\"198\" stroke-width=\".8\"/><circle r=\"207\" stroke-width=\".8\"/><circle r=\"221\" stroke-width=\".8\"/><g transform=\"rotate(0)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(22.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(45)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(67.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(90)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(112.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(135)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(157.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(180)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(202.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(225)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(247.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(270)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(292.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(315)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><g transform=\"rotate(337.5)\"><path d=\"M0 -18 Q-60 -97 0 -190 Q60 -97 0 -18ZM0 -55 Q-29 -103 0 -152 Q29 -103 0 -55Z\"/><path d=\"M0 -195v-26\" /><circle cy=\"-204\" r=\"3\"/></g><path d=\"m0 -52 9 43 43 9 -43 9 -9 43 -9 -43 -43 -9 43 -9Z\" fill=\"currentColor\"/></g></svg>";
+const LINES={"투기":{"ab":["괴력","강철 피부","검기","초인적인 속도","무기에 기운 두르기","지치지 않는 체력"],"d":"몸과 무기의 힘을 끌어올린다. 엄청난 힘, 강철 같은 피부, 검에 기운 싣기."},"원소":{"ab":["불꽃","물","바람","땅","번개","얼음"],"d":"불, 물, 바람, 땅, 번개, 얼음 중 하나를 다룬다."},"감응":{"ab":["기척 탐지","추적","약점 간파","짧은 예지","거짓말 간파"],"d":"감각이 날카로워진다. 숨은 기척 찾기, 추적, 약점 알아채기, 짧은 앞날 보기."},"신성":{"ab":["치유","정화","축복","결계(보호막)"],"d":"신성한 힘으로 상처를 치료하고, 어둠을 정화하고, 보호막을 친다."},"마도":{"ab":["마력탄","마법진","봉인술","마력 감지"],"d":"순수한 마력을 다룬다. 마력 쏘기, 마법진 그리기, 봉인하기."},"생명":{"ab":["동물과 교감","식물 성장","독과 약 만들기","동물의 감각 빌리기"],"d":"동물과 마음을 나누고, 식물을 키우고, 독과 약을 만든다."},"연성":{"ab":["금속 다루기","연금술","아티팩트 수리","물질 변환"],"d":"물질을 바꾸거나 만든다. 금속 다루기, 연금술, 아티팩트 고치기."},"정신":{"ab":["환각","매혹","마음 읽기","기억 엿보기"],"d":"마음을 다룬다. 환각 보여 주기, 홀리기, 마음 읽기, 기억 엿보기."},"소환":{"ab":["정령 계약","마수 계약","그림자 짐승 부르기"],"d":"정령이나 마수와 계약해서 불러낸다."},"공간":{"ab":["짧은 순간이동","물건 수납(보이지 않는 공간)","게이트 위치 감지"],"d":"공간을 다룬다. 짧은 순간이동, 물건 숨겨 넣기, 게이트 위치 찾기."},"특이":{"ab":["시간 늦추기","행운","운명 엿보기","꿈 속 걷기","그림자에 녹아들기"],"d":"어디에도 속하지 않는 능력. 시간 늦추기, 행운, 운명 엿보기 등."},"사령":{"ab":["망자와 대화","저주","시체 조종"],"d":"죽음과 저주를 다룬다. 죽은 자와 대화하기, 저주 걸기, 시체 움직이기."},"변이":{"ab":["칼날 같은 손톱","비늘 피부","빠른 회복","짐승의 눈"],"d":"몸이 마수처럼 바뀐다. 손톱이 발톱으로, 피부가 비늘로."}};
+const QUESTIONS=[["아침 일찍 베른에 도착했다. 막 문을 연 가게들 사이로 갓 구운 빵 냄새가 퍼졌다.", [["여관부터 찾아가 오늘 묵을 방을 먼저 잡아 둔다.", "연공", "장지", "신중"], ["빵 냄새를 따라 장터로 가서 가게들을 구경한다.", "원소", "자교", "열정"], ["길드 게시판으로 가서 오늘 할 만한 의뢰를 고른다.", "마감", "모학", "전략"], ["광장 분수 옆 벤치에 앉아 혼자 숨부터 돌린다.", "생변", "자", "독립"]], "아침 · 마을 입구", "마을에 도착하면 어디에 먼저 들를까?"], ["광장에서 모험가가 나를 불러 세웠다. “마을 밖에 하얀 문 보이시죠? 초보자도 들어갈 수 있는 던전 입구예요. 우린 백문이라고 불러요. 저 안에 짐마차가 갇혔어요. 같이 가 주실래요?”", [["“같이 가요!” 바로 모험가를 따라나선다.", "투신", "전지", "열정"], ["“품삯은 얼마인가요?” 보상부터 정하고 따라간다.", "정연", "돈학", "전략"], ["정중히 거절하고, 혼자 백문으로 향한다.", "공변", "모", "독립"], ["몇 명이 갇혔는지, 안이 얼마나 위험한지 먼저 물어본 뒤 따라간다.", "감신", "학지", "신중"]], "오전 · 광장", "모험가의 부탁에 어떻게 답할까?"], ["안개 낀 풀밭에서 기다란 앞니가 번뜩였다. 이곳에 사는 마수, 이빨토끼였다. 서너 마리 중 한 마리가 무리에서 튀어나와 내 쪽으로 달려왔다.", [["옆으로 비켜서서, 달려드는 녀석의 움직임부터 지켜본다.", "생감", "자학", "신중"], ["먼저 달려 나가 앞장선 이빨토끼를 막아선다.", "투원", "전모", "열정"], ["일행에서 빠져나와 바위 쪽으로 돌아, 혼자 무리의 옆을 노린다.", "변공", "모자", "독립"], ["“왼쪽에서 와요!” 뒤쪽 일행에게 소리쳐 방향을 알린다.", "소신", "지교", "협력"]], "오전 · 백문 너머", "이빨토끼가 다가오면 어떻게 할까?"], ["풀밭 끝에서 짐마차를 만났다. 바퀴 하나가 진흙에 깊이 박혀 있었다. 마부가 이마의 땀을 닦으며 이쪽을 돌아봤다.", [["짐칸의 무거운 상자부터 내려 마차를 가볍게 만든다.", "연마", "장학", "전략"], ["“하나, 둘!” 먼저 구령을 붙이며 바퀴를 민다.", "투소", "전교", "열정"], ["길목으로 달려가 지나가던 모험가들에게 도움을 청한다.", "공신", "지교", "협력"], ["마부에게 가볍게 인사하고, 내 갈 길을 계속 간다.", "변사", "자", "독립"]], "한낮 · 짐마차", "마차 앞에서 나는 어떻게 할까?"], ["던전 가장 안쪽의 돌방에서 흰 뿔사슴이 고개를 숙였다. 이곳을 지키는 마수였다. 첫 돌진이 빗나가자 놈은 크게 원을 그리며 몸을 돌렸다.", [["놈이 몸을 돌리는 순간을 노려, 드러난 옆구리를 친다.", "감마", "학전", "전략"], ["동료들이 물러설 수 있도록 뒤쪽 출구를 지키며 길을 터 둔다.", "신소", "지모", "협력"], ["소리를 지르며 돌기둥 쪽으로 뛰어, 놈의 시선을 내게 끈다.", "투변", "전지", "열정"], ["거리를 벌리고, 놈이 돌진한 뒤 어디서 멈추는지 지켜본다.", "특감", "학모", "신중"]], "오후 · 보스방", "다음 돌진에 어떻게 대비할까?"], ["싸움이 끝나고 먼지가 가라앉았다. 내 발밑에 공격을 한 번 막아 주는 수호석이 떨어져 있었다. 동료들은 아직 눈치채지 못했다.", [["일단 주워 두고, 전리품을 나눌 때 다 같이 정하자고 한다.", "연신", "돈장", "신중"], ["“제 몫의 마석을 드릴 테니, 이건 제가 가질게요.” 하고 제안한다.", "원정", "교전", "전략"], ["아무 말 없이 주머니에 넣는다.", "사공", "모장", "독립"], ["아까 뿔에 받힐 뻔한 동료에게 “이거 지니고 다녀.” 하고 건넨다.", "신생", "지자", "협력"]], "늦은 오후 · 전리품", "수호석을 어떻게 할까?"], ["마을에 돌아오니 식당마다 저녁 불을 밝히고 있었다. 장비를 내려놓은 동료가 어디서 먹으면 좋을지 물었다.", [["값과 거리를 따져, 가장 가까운 식당으로 들어간다.", "변연", "장", "전략"], ["“어디가 맛있어요?” 이 마을 출신 동료의 단골집으로 따라간다.", "소정", "교지", "협력"], ["긴 줄이 늘어선 오리구이 집으로 일행을 끌고 가 줄을 선다.", "원특", "모자", "열정"], ["“오늘은 먼저 들어갈게요.” 여관으로 돌아가 혼자 조용히 먹는다.", "사생", "자", "독립"]], "저녁 · 마을 식당", "저녁은 어디서 먹을까?"], ["상인이 동료의 소매를 붙잡고 돈주머니를 내놓으라고 했다. 주머니가 사라졌을 때 곁에 있던 사람은 그 동료뿐이란다. 나는 그 순간을 보지 못했다.", [["동료 곁으로 가서 “괜찮아, 같이 찾아보자.” 하고 다독인다.", "정소", "교학", "협력"], ["상인에게 주머니를 마지막으로 본 곳을 묻고, 그 주변부터 찾아본다.", "감마", "장학", "전략"], ["“제 동료는 그럴 사람이 아니에요.” 상인 앞에 나서서 동료 편을 든다.", "신원", "지전", "열정"], ["끼어들지 않고, 두 사람의 말이 어디서 엇갈리는지 귀 기울인다.", "특사", "학자", "신중"]], "저녁 · 여관 앞", "동료가 의심받는 상황에서 어떻게 할까?"], ["돈주머니는 상인의 수레 밑에서 나왔다. 사람들이 흩어진 뒤, 오늘 마음이 갔던 동료가 곁에 남았다. “강가에 등불이 켜졌네요. 조금 걷다 갈래요?”", [["“좋아요. 사실 저도 더 얘기하고 싶었어요.” 먼저 마음을 꺼낸다.", "원정", "교전", "열정"], ["말없이 웃으며 고개를 끄덕이고, 나란히 걷는다.", "생소", "자지", "신중"], ["“오늘은 다들 지쳤으니, 내일 아침 같이 먹어요.” 하고 약속을 잡는다.", "정공", "지교", "협력"], ["“오늘 고마웠어요. 잘 자요.” 인사하고 먼저 숙소로 돌아간다.", "사변", "모", "독립"]], "밤 · 강가의 등불", "산책을 청한 동료에게 어떻게 답할까?"], ["장화를 벗어 문 옆에 놓았다. 열린 창으로 물소리가 들리고, 아래층에선 아직 동료들의 웃음소리가 났다.", [["창문을 활짝 열고 누워, 물소리를 들으며 하루를 정리한다.", "생원", "자", "독립"], ["다시 장화를 신고, 웃음소리가 나는 아래층으로 내려간다.", "소투", "교모", "열정"], ["지도를 펴고 내일 갈 길과 들를 곳을 미리 짚어 둔다.", "마공", "학장", "전략"], ["오늘 있었던 일을 수첩에 차근차근 적어 둔다.", "특사", "학자", "신중"]], "밤 · 여관방", "잠들기 전 마지막으로 무엇을 할까?"]];
+const LCODE={투:'투기',원:'원소',감:'감응',신:'신성',마:'마도',생:'생명',연:'연성',정:'정신',소:'소환',공:'공간',특:'특이',사:'사령',변:'변이'};
+const abilityTraits={
+ 투:['전장','지전','전학','모전','장전','자지'], 원:['전교','지자','모교','지장','학전','자학'],
+ 감:['자지','모자','장학','학모','교지'], 신:['지자','학장','교지','전지'], 마:['전모','학장','지학','모학'],
+ 생:['교자','자장','장학','모자'], 연:['장전','학자','지장','모학'], 정:['모학','교전','지교','학지'],
+ 소:['자교','전모','모지'], 공:['모전','장지','학모'], 특:['지장','교모','모학','학자','자모'],
+ 사:['교학','전모','장지'], 변:['전장','지전','자지','모학']
+};
+// 능력마다 잘 맞는 성격(첫째가 가장 잘 맞음)
+const ABILITY_PERSONA={"괴력": ["열정", "협력"], "강철 피부": ["협력", "신중"], "검기": ["전략", "열정"], "초인적인 속도": ["열정", "독립"], "무기에 기운 두르기": ["전략", "독립"], "지치지 않는 체력": ["협력", "신중"], "불꽃": ["열정", "독립"], "물": ["협력", "신중"], "바람": ["독립", "열정"], "땅": ["협력", "신중"], "번개": ["열정", "전략"], "얼음": ["신중", "전략"], "기척 탐지": ["신중", "협력"], "추적": ["독립", "전략"], "약점 간파": ["전략", "신중"], "짧은 예지": ["전략", "신중"], "거짓말 간파": ["신중", "전략"], "치유": ["협력", "신중"], "정화": ["신중", "협력"], "축복": ["협력", "열정"], "결계(보호막)": ["협력", "신중"], "마력탄": ["열정", "전략"], "마법진": ["전략", "신중"], "봉인술": ["신중", "전략"], "마력 감지": ["신중", "독립"], "동물과 교감": ["협력", "독립"], "식물 성장": ["신중", "협력"], "독과 약 만들기": ["전략", "독립"], "동물의 감각 빌리기": ["독립", "신중"], "금속 다루기": ["협력", "전략"], "연금술": ["전략", "독립"], "아티팩트 수리": ["신중", "협력"], "물질 변환": ["전략", "열정"], "환각": ["전략", "독립"], "매혹": ["열정", "협력"], "마음 읽기": ["협력", "신중"], "기억 엿보기": ["신중", "전략"], "정령 계약": ["협력", "열정"], "마수 계약": ["열정", "독립"], "그림자 짐승 부르기": ["독립", "전략"], "짧은 순간이동": ["열정", "협력"], "물건 수납(보이지 않는 공간)": ["전략", "신중"], "게이트 위치 감지": ["독립", "전략"], "시간 늦추기": ["신중", "전략"], "행운": ["열정", "독립"], "운명 엿보기": ["전략", "신중"], "꿈 속 걷기": ["독립", "신중"], "그림자에 녹아들기": ["독립", "신중"], "망자와 대화": ["신중", "독립"], "저주": ["전략", "독립"], "시체 조종": ["독립", "전략"], "칼날 같은 손톱": ["독립", "열정"], "비늘 피부": ["협력", "신중"], "빠른 회복": ["열정", "독립"], "짐승의 눈": ["신중", "전략"]};
+const PERSONA_W=[2,1];
+function suitedAbility(line,abilities,traits,persona={}){
+ const weights=abilityTraits[line];
+ const score=i=>2*(traits[weights[i][0]]||0)+(traits[weights[i][1]]||0)+ABILITY_PERSONA[abilities[i]].reduce((t,k,j)=>t+PERSONA_W[j]*(persona[k]||0),0);
+ return abilities.reduce((best,_,i)=>score(i)>score(best)?i:best,0);
+}
+const LV_W=[[1,18],[2,26],[3,25],[4,16],[5,9],[6,4],[7,2]];
+const PERSONALITY = {
+ 독립:['자기 걸음으로 길을 내는 사람','당신은 남들이 움직일 때도 자기 마음부터 확인하는 사람이다. 어디에 시간을 쓰고 누구와 함께할지 직접 골라야 하루가 내 것처럼 느껴진다.','당신의 침묵을 동의로 받아들이는 동료도 있다. 따로 움직이고 싶을 때 한마디 남겨 두면 서로 훨씬 편하다.'],
+ 열정:['먼저 한 발 내딛는 사람','당신은 마음이 움직이면 행동으로 답하는 사람이다. 누군가 첫발을 떼야 할 때 당신이 나서면, 망설이던 동료도 따라갈 용기를 얻는다.','신이 나서 앞서가는 순간, 뒤처진 동료가 당신을 부르기 어려울 수 있다. 출발 직전 한 번 돌아보는 습관이 잘 어울린다.'],
+ 신중:['한 번 더 살피고 움직이는 사람','당신은 무엇을 감수할지 스스로 납득한 뒤에 움직이는 사람이다. 남들이 지나친 작은 낌새를 기억해 두었다가 결정적인 순간에 꺼내는 편이다.','확신이 설 때까지 기다리다 보면 곁에서는 당신이 무엇을 봤는지 모른다. 아직 짐작뿐이어도 먼저 말해 보는 장면이 잘 어울린다.'],
+ 전략:['다음 수를 그려 두는 사람','당신은 일이 꼬였을 때 무엇부터 바꾸면 좋을지 생각하는 사람이다. 모두가 같은 곳에 힘을 쓰고 있을 때 다른 순서나 더 나은 조건을 찾아낸다.','당신에게는 이미 답이 보이는 순간에도 동료는 이제 막 고민을 시작했을 수 있다. 결론에 이른 이유 하나를 건네면 설득력이 살아난다.'],
+ 협력:['빈자리를 알아보고 채우는 사람','당신은 여럿이 모이면 그 사이에 비어 있는 역할을 알아보는 사람이다. 당신과 함께한 동료는 자기가 필요할 때 누군가 곁에 있었다는 걸 기억한다.','남의 몫부터 살피다 보면 당신이 바라는 보상은 아무도 눈치채지 못할 수 있다. 정말 탐나는 것이 생기면 먼저 골라 봐도 좋다.']
+};
+// Each fragment describes the corresponding answer in the scene, in the player's voice.
+const MOMENTS=[["여관부터 찾아가 묵을 방을 먼저 잡아 뒀다", "빵 냄새를 따라 장터를 구경했다", "길드 게시판에서 오늘 할 의뢰를 골랐다", "광장 벤치에 앉아 혼자 숨부터 돌렸다"], ["망설임 없이 모험가를 따라나섰다", "품삯부터 정하고 모험가와 동행했다", "부탁을 정중히 거절하고 혼자 백문으로 향했다", "몇 명이 갇혔고 얼마나 위험한지 먼저 묻고 따라갔다"], ["옆으로 비켜서서 이빨토끼의 움직임부터 지켜봤다", "먼저 달려 나가 앞장선 이빨토끼를 막아섰다", "일행에서 빠져나와 혼자 무리의 옆을 노렸다", "뒤쪽 일행에게 마수가 오는 방향을 소리쳐 알렸다"], ["짐칸의 무거운 상자부터 내려 마차를 가볍게 했다", "먼저 구령을 붙이며 사람들과 바퀴를 밀었다", "길목으로 달려가 다른 모험가들에게 도움을 청했다", "마부에게 인사만 하고 내 갈 길을 갔다"], ["뿔사슴이 몸을 돌리는 순간 드러난 옆구리를 쳤다", "동료들이 물러설 수 있도록 뒤쪽 길을 터 뒀다", "돌기둥 쪽으로 뛰어 뿔사슴의 시선을 내게 끌었다", "거리를 벌리고 뿔사슴이 멈추는 지점을 지켜봤다"], ["수호석을 주워 두고 나눌 때 다 같이 정하자고 했다", "내 몫의 마석을 내놓고 수호석을 갖겠다고 제안했다", "아무 말 없이 수호석을 주머니에 넣었다", "뿔에 받힐 뻔한 동료에게 수호석을 건넸다"], ["값과 거리를 따져 가까운 식당에 들어갔다", "마을 출신 동료의 단골집으로 따라갔다", "일행을 끌고 오리구이 집에 줄을 섰다", "여관으로 돌아가 혼자 조용히 저녁을 먹었다"], ["의심받는 동료 곁으로 가서 같이 찾아보자고 다독였다", "상인에게 주머니를 마지막으로 본 곳을 묻고 그 주변부터 찾았다", "상인 앞에 나서서 동료 편을 들었다", "끼어들지 않고 두 사람의 말이 엇갈리는 지점을 들었다"], ["더 얘기하고 싶었다고 먼저 마음을 꺼냈다", "말없이 웃으며 동료와 나란히 걸었다", "내일 아침을 같이 먹자고 약속을 잡았다", "고맙다고 인사하고 먼저 숙소로 돌아갔다"], ["창문을 열고 누워 물소리를 들으며 하루를 정리했다", "다시 장화를 신고 동료들이 있는 아래층으로 내려갔다", "지도를 펴고 내일 갈 길을 미리 짚어 뒀다", "오늘 있었던 일을 수첩에 차근차근 적어 뒀다"]];
+const GIFT_USE={
+ '괴력':'여럿이 달라붙어도 꼼짝 않던 수레를 한 번에 들어 올릴 수 있다.',
+ '강철 피부':'동료와 위험 사이에 한 걸음 먼저 서도 버틸 수 있다.',
+ '검기':'눈앞에 빈틈이 생긴 순간 검끝에 힘을 모아 승부를 걸 수 있다.',
+ '초인적인 속도':'기회가 닫히기 전에 가장 먼저 그 자리에 닿을 수 있다.',
+ '무기에 기운 두르기':'손에 익은 무기를 그대로 써서 동료가 뚫지 못한 방어를 돌파할 수 있다.',
+ '지치지 않는 체력':'오래 걷는 날에도 뒤처진 사람과 끝까지 보폭을 맞출 수 있다.',
+ '불꽃':'어두운 야영지에 첫 불을 놓거나 길을 가로막은 마수를 물릴 수 있다.',
+ '물':'흩어지는 물줄기를 한곳에 모아 필요한 곳으로 흘려보낼 수 있다.',
+ '바람':'막힌 안개를 걷어 내고 일행 앞에 길을 열 수 있다.',
+ '땅':'흔들리는 발판을 다져 일행이 안심하고 건너게 할 수 있다.',
+ '번개':'상대가 드러낸 짧은 틈을 한 줄기 섬광으로 붙잡을 수 있다.',
+ '얼음':'무너지는 길을 잠시 얼려 다음 걸음을 고를 시간을 벌 수 있다.',
+ '기척 탐지':'풀숲에서 무언가 나오기 전에 일행을 멈춰 세울 수 있다.',
+ '추적':'끊긴 듯 보이는 발자국에서 다음 행선지를 찾아낼 수 있다.',
+ '약점 간파':'몇 번이고 정면으로 맞붙지 않아도, 단 한 번 노릴 빈틈을 알아낼 수 있다.',
+ '짧은 예지':'다가올 몇 초를 먼저 보고 동료가 발을 디딜 자리를 바꿔 줄 수 있다.',
+ '거짓말 간파':'말이 엇갈릴 때 누구의 어떤 말을 더 살펴야 할지 가려낼 수 있다.',
+ '치유':'위험이 지나간 뒤에도 다친 동료 곁에 남아 다시 걸을 힘을 줄 수 있다.',
+ '정화':'눈앞의 상처를 넘어서 그 안에 남은 해로운 기운까지 걷어 낼 수 있다.',
+ '축복':'동료가 자기 힘으로 해내고 싶은 순간에 조용히 힘을 보탤 수 있다.',
+ '결계(보호막)':'누군가를 두고 물러설 수 없는 순간, 함께 버틸 자리를 만들 수 있다.',
+ '마력탄':'쏠 때와 방향을 직접 정해 필요한 한 지점에 힘을 집중할 수 있다.',
+ '마법진':'미리 짜 둔 순서가 정확히 발동하도록 전장의 조건을 준비할 수 있다.',
+ '봉인술':'위험한 힘을 잠재워 모두에게 다음 행동을 고를 시간을 줄 수 있다.',
+ '마력 감지':'겉으로 조용한 물건이나 장소에 남은 마력의 흔적을 읽을 수 있다.',
+ '동물과 교감':'먼저 덤벼야 할지 고민되는 순간, 눈앞의 짐승이 왜 겁을 먹었는지 느낄 수 있다.',
+ '식물 성장':'작은 싹을 길러 일행에게 그늘과 먹을 것을 남길 수 있다.',
+ '독과 약 만들기':'같은 재료라도 눈앞의 문제에 맞춰 다른 쓰임을 찾아낼 수 있다.',
+ '동물의 감각 빌리기':'사람의 눈높이에서는 놓친 흔적을 다른 감각으로 따라갈 수 있다.',
+ '금속 다루기':'길에서 휜 바퀴축이나 망가진 장비를 손수 고쳐 쓸 수 있다.',
+ '연금술':'가진 재료를 새로 조합해 막다른 상황에서 뜻밖의 해법을 만들 수 있다.',
+ '아티팩트 수리':'남들이 다 썼다고 여긴 물건에서 쓸모를 되살릴 수 있다.',
+ '물질 변환':'손에 없는 도구를 기다리는 대신 주변 재료의 성질을 바꿔 길을 낼 수 있다.',
+ '환각':'시선을 다른 곳으로 돌려 힘으로 부딪치지 않고도 움직일 틈을 만들 수 있다.',
+ '매혹':'팽팽한 대치에서 상대의 주목을 당신에게 돌릴 수 있다.',
+ '마음 읽기':'겉으로 꺼내지 못한 걱정을 알아채고 먼저 손을 내밀 수 있다.',
+ '기억 엿보기':'엇갈리는 증언 뒤에 각자가 실제로 본 장면을 짚어 낼 수 있다.',
+ '정령 계약':'혼자 할 수 있는 일에 정령의 다른 감각과 재주를 더할 수 있다.',
+ '마수 계약':'마주친 마수와의 관계를 바꿔 다음 문에서는 함께 싸울 수 있다.',
+ '그림자 짐승 부르기':'사람이 나서기 어려운 곳에 먼저 보낼 동행을 부를 수 있다.',
+ '짧은 순간이동':'도움이 필요한 자리로 단숨에 건너가거나 위험에서 빠져나올 수 있다.',
+ '물건 수납(보이지 않는 공간)':'짐에 두 손이 묶이지 않고 필요한 물건만 제때 꺼낼 수 있다.',
+ '게이트 위치 감지':'어디로 들어가고 어디로 돌아올지 스스로 길을 정할 수 있다.',
+ '시간 늦추기':'순식간에 지나가는 장면 속에서 한 번 더 보고 결정할 여유를 얻는다.',
+ '행운':'해 볼 만한 일 앞에서 한 걸음 내디딜 때 작은 우연까지 당신 편이 될 수 있다.',
+ '운명 엿보기':'서로 다른 선택이 어디로 이어질지 한발 앞서 가늠할 수 있다.',
+ '꿈 속 걷기':'낮에 다 이해하지 못한 마음을 꿈속 풍경에서 다시 만날 수 있다.',
+ '그림자에 녹아들기':'눈에 띄고 싶지 않은 순간, 물러날 때를 직접 고를 수 있다.',
+ '망자와 대화':'아무도 대답할 수 없던 질문을 그날 그 자리에 있던 망자에게 건넬 수 있다.',
+ '저주':'정면으로 맞서기 힘든 상대의 기세를 눈에 띄지 않게 꺾을 수 있다.',
+ '시체 조종':'산 사람이 들어가기 힘든 위험한 곳에서도 대신 움직일 손을 마련할 수 있다.',
+ '칼날 같은 손톱':'주변에 도구가 없어도 제 손으로 엉킨 줄과 덤불을 끊을 수 있다.',
+ '비늘 피부':'피할 수 없는 충격이 와도 자리를 지킬 수 있다.',
+ '빠른 회복':'한 번 넘어진 뒤에도 스스로 일어나 다시 길을 고를 수 있다.',
+ '짐승의 눈':'빛이 닿지 않는 곳에서도 무엇이 움직이는지 알아볼 수 있다.'
+};
+const BLENDS={
+ '독립/신중':['내가 납득할 때 움직이는 사람','당신은 여러 사람이 한꺼번에 움직여도 자기 눈으로 상황을 확인할 여유를 남겨 두는 사람이다. 혼자 생각할 시간이 있으면 무엇을 감수할 수 있고 어디서 멈춰야 하는지 더 분명하게 판단한다.'],
+ '독립/열정':['마음이 가는 일에 먼저 뛰어드는 사람','당신이 힘을 쏟는 기준은 분명하다. 남들이 재촉한다고 서두르지는 않지만, 스스로 해 보고 싶다고 느낀 일에는 누구보다 빨리 몸을 싣는다. 자기 몫을 직접 고를 수 있을 때 추진력이 살아난다.'],
+ '독립/전략':['자기 길을 직접 설계하는 사람','당신은 주어진 일을 바로 받아들기 전에 그것이 내 목적과 맞는지 살핀다. 시간과 수고를 어디에 쓸지 스스로 정하는 편이고, 돌아가는 길처럼 보여도 얻을 것이 분명하면 그쪽을 고를 수 있다.'],
+ '독립/협력':['거리를 지키면서도 곁을 내주는 사람','당신에게는 혼자 쓸 시간도, 사람을 위해 비워 둘 자리도 필요하다. 계속 어울려야 친한 사이라고 여기기보다 정작 손이 필요한 순간에 곁을 지키는 쪽에 가깝다.'],
+ '신중/열정':['때를 살피고 나면 주저하지 않는 사람','당신은 첫발을 떼는 속도와 마음을 정한 뒤의 속도가 다른 사람이다. 낯선 일 앞에서는 위험을 살피지만, 왜 나서야 하는지 납득한 순간에는 망설이던 사람이 맞나 싶을 만큼 과감해진다.'],
+ '신중/전략':['작은 단서에서 다음 수를 찾는 사람','당신은 불확실한 상황에서 먼저 판단의 근거를 모으는 사람이다. 눈앞의 문제가 어디서 시작됐는지 짚고, 힘을 조금만 써도 결과가 달라질 지점을 찾는 데 강점이 있다.'],
+ '신중/협력':['살핀 뒤에 손을 내미는 사람','당신은 상대가 곤란해 보일 때 곧바로 대신 결정해 주기보다, 먼저 무엇이 필요한지 알아보는 사람이다. 위험한 순간에도 동료가 어디에 있는지, 내가 나섰을 때 그 사람에게 어떤 영향이 갈지를 함께 생각한다. 그래서 곁에 있는 사람은 자기 속도를 존중받는다고 느끼기 쉽다.'],
+ '열정/전략':['기회를 알아보고 행동으로 옮기는 사람','당신은 해 볼 만한 일에 마음이 빨리 움직이고, 그 마음을 구체적인 행동으로 바꾸는 사람이다. 무작정 힘을 쏟기보다 지금 가장 효과가 클 만한 일에 먼저 손을 대는 편이다.'],
+ '열정/협력':['사람이 필요할 때 먼저 나서는 사람','당신은 누군가의 곤란함을 알아차리면 두고 보기 어려운 사람이다. 특히 여럿이 서로 눈치만 보고 있을 때 먼저 말을 걸거나 움직여 다른 사람도 참여하기 쉽게 만든다.'],
+ '전략/협력':['함께 해낼 방법을 찾는 사람','당신은 여럿이 어려움에 부딪히면 누가 더 고생해야 할지를 묻기 전에 일의 순서와 역할부터 살피는 사람이다. 동료의 사정을 고려하면서도 현실적으로 끝까지 해낼 수 있는 방법을 찾는다.']
+};
+const INSTINCT={
+ 전:'기회가 왔을 때 먼저 행동해 상황을 바꾸는 데 강점이 있다.',
+ 지:'상황이 급해져도 누가 도움을 필요로 하는지 놓치지 않는 편이다.',
+ 학:'겉으로 드러난 현상에서 단서를 모으고 그 이유를 짚는 편이다.',
+ 교:'상대의 반응을 읽고 서로 움직일 수 있는 접점을 찾는 데 능하다.',
+ 모:'길이 막혔을 때 움직일 수 있는 자리와 다른 경로를 잘 떠올린다.',
+ 장:'지금 가진 도구와 조건으로 무엇을 바꿀 수 있을지 구체적으로 생각한다.',
+ 자:'주변의 흐름과 작은 변화를 자기 속도로 알아차리는 편이다.'
+};
+const TRAIT_ORDER='전지학교모장자';
+const TRAIT_PAIRS={
+ 전지:['수호형 행동가','위험한 순간에 가장 먼저 움직이되, 그 목적은 늘 누군가를 지키는 데 있다.'],
+ 전학:['분석형 공격수','상대를 관찰해 결정적인 틈을 찾고, 찾는 즉시 승부를 건다.'],
+ 전교:['선봉형 리더','먼저 나서는 모습으로 주변의 마음을 움직이고 흐름을 만든다.'],
+ 전모:['돌파형 개척자','막힌 길 앞에서 돌아가기보다 새 길을 뚫는 쪽을 택한다.'],
+ 전장:['실전형 해결사','손에 쥔 도구와 기술로 눈앞의 문제를 곧장 처리한다.'],
+ 전자:['본능형 투사','남의 신호보다 자기 감각을 믿고, 감각이 맞다고 할 때 망설임 없이 움직인다.'],
+ 지학:['관찰형 보호자','누가 위험한지 먼저 살피고, 근거를 바탕으로 지킬 방법을 고른다.'],
+ 지교:['조율형 보호자','사람 사이의 긴장을 읽고, 아무도 다치지 않는 쪽으로 상황을 이끈다.'],
+ 지모:['후방형 개척자','일행이 무사히 돌아올 길을 먼저 확보한 뒤에 앞으로 나아간다.'],
+ 지장:['실무형 지원가','말보다 손으로 돕는다. 필요한 물건과 자리를 미리 챙겨 두는 편이다.'],
+ 지자:['고요한 수호자','앞에 나서지 않아도 곁에 있는 사람의 작은 변화를 가장 먼저 알아챈다.'],
+ 학교:['통찰형 중재자','말과 표정 사이의 어긋남을 읽고, 사실을 근거로 사람들을 설득한다.'],
+ 학모:['탐구형 모험가','낯선 것을 피하지 않고, 이해될 때까지 파고들어 길을 찾는다.'],
+ 학장:['분석형 기술자','원리를 이해한 뒤 손으로 구현해 내는, 이론과 실무를 함께 갖춘 타입이다.'],
+ 학자:['내성형 관찰자','혼자 단서를 곱씹는 시간 속에서 남들이 놓친 결론에 이른다.'],
+ 교모:['사교형 모험가','새로운 장소와 새로운 사람 모두에게서 기회를 찾아낸다.'],
+ 교장:['현실형 협상가','사람들의 필요와 가진 자원을 맞춰, 모두가 움직일 수 있는 조건을 만든다.'],
+ 교자:['공감형 관찰자','사람들 속에 있어도 자기 속도를 잃지 않고, 분위기의 결을 섬세하게 느낀다.'],
+ 모장:['야전형 개척자','낯선 땅에서도 주변 재료로 길과 쉴 곳을 만들어 낸다.'],
+ 모자:['자유로운 탐험가','정해진 길보다 스스로 고른 길에서 더 많은 것을 발견한다.'],
+ 장자:['독립형 장인','자기 손과 판단을 믿고, 맡은 일을 끝까지 자기 기준으로 완성한다.']
+};
+const ABILITY_WHY={
+ '괴력':'괴력은 재지 않고 정면으로 부딪치는 결단이 있어야 제값을 하는 힘이다.',
+ '강철 피부':'강철 피부는 물러서지 않고 그 자리를 버티려는 사람에게 깨어나는 힘이다.',
+ '검기':'검기는 한순간에 모든 힘을 모으는 집중력이 핵심인 힘이다.',
+ '초인적인 속도':'초인적인 속도는 판단과 행동 사이의 간격이 짧은 사람에게 어울린다.',
+ '무기에 기운 두르기':'무기에 기운을 두르는 힘은 익숙한 도구를 끝까지 믿고 다듬는 사람의 것이다.',
+ '지치지 않는 체력':'지치지 않는 체력은 빠르기보다 꾸준함으로 승부하는 사람에게 맞는다.',
+ '불꽃':'불꽃은 마음의 온도가 높고 결정이 분명한 사람에게 쉽게 응답한다.',
+ '물':'물은 흐름을 거스르기보다 읽고 이끄는 유연함을 요구한다.',
+ '바람':'바람은 한곳에 머물지 않고 길을 여는 사람에게 어울리는 원소다.',
+ '땅':'땅은 흔들리지 않는 기반을 만드는 일, 곧 버팀목 역할에 강한 사람에게 맞는다.',
+ '번개':'번개는 짧은 틈을 놓치지 않는 순간 판단력이 핵심이다.',
+ '얼음':'얼음은 들뜬 상황을 멈춰 세우는 침착함에서 힘을 얻는다.',
+ '기척 탐지':'기척 탐지는 주변의 작은 변화에 늘 주의를 열어 두는 사람에게 깨어난다.',
+ '추적':'추적은 흩어진 흔적을 하나의 이야기로 잇는 끈기가 필요하다.',
+ '약점 간파':'약점 간파는 넓게 보기보다 한 지점을 오래 보는 관찰력이 핵심이다.',
+ '짧은 예지':'짧은 예지는 다음 장면을 먼저 그려 보는 습관이 있는 사람에게 열린다.',
+ '거짓말 간파':'거짓말 간파는 말과 표정의 어긋남을 그냥 넘기지 않는 사람에게 맞는다.',
+ '치유':'치유는 위험이 지나간 뒤에도 곁에 남는 사람에게 깃드는 힘이다.',
+ '정화':'정화는 겉의 상처보다 그 원인까지 보려는 사람에게 어울린다.',
+ '축복':'축복은 앞에 서기보다 남이 해내도록 밀어주는 사람의 힘이다.',
+ '결계(보호막)':'결계는 물러설 수 없는 자리를 끝까지 지키려는 마음에서 단단해진다.',
+ '마력탄':'마력탄은 목표를 분명히 정하고 그 한 점에 힘을 모으는 사람에게 맞는다.',
+ '마법진':'마법진은 미리 설계하고 순서를 짜는 사람이 가장 잘 다루는 힘이다.',
+ '봉인술':'봉인술은 무엇을 멈춰야 할지 아는 판단력과 절제가 핵심이다.',
+ '마력 감지':'마력 감지는 조용한 것 속의 이상함을 알아채는 섬세함에서 시작된다.',
+ '동물과 교감':'동물과 교감은 말보다 기색을 먼저 읽는 사람에게 열리는 힘이다.',
+ '식물 성장':'식물 성장은 결과를 서두르지 않고 기다릴 줄 아는 사람에게 맞는다.',
+ '독과 약 만들기':'독과 약 만들기는 같은 재료에서 다른 쓰임을 찾는 응용력이 핵심이다.',
+ '동물의 감각 빌리기':'동물의 감각 빌리기는 자기 시선을 내려놓고 다른 관점을 받아들이는 유연함이 필요하다.',
+ '금속 다루기':'금속 다루기는 망가진 것을 버리지 않고 고쳐 쓰는 실무 감각에서 나온다.',
+ '연금술':'연금술은 원리를 이해하고 조합을 실험하는 탐구심이 있어야 다룰 수 있다.',
+ '아티팩트 수리':'아티팩트 수리는 남들이 끝났다고 여긴 물건에서 가능성을 보는 눈이 필요하다.',
+ '물질 변환':'물질 변환은 없는 도구를 기다리지 않고 지금 있는 것으로 해법을 만드는 사람에게 맞는다.',
+ '환각':'환각은 힘으로 부딪치기보다 상대의 시선을 움직이는 영리함이 핵심이다.',
+ '매혹':'매혹은 사람의 주목을 끌고 분위기를 이끄는 존재감에서 힘을 얻는다.',
+ '마음 읽기':'마음 읽기는 말하지 않은 것을 궁금해하는 공감력에서 시작된다.',
+ '기억 엿보기':'기억 엿보기는 엇갈린 이야기 속에서 사실을 가려내려는 사람에게 맞는다.',
+ '정령 계약':'정령 계약은 나와 다른 존재를 동등한 동료로 대하는 태도가 있어야 맺어진다.',
+ '마수 계약':'마수 계약은 적이었던 상대와도 관계를 다시 짤 수 있는 대담함이 필요하다.',
+ '그림자 짐승 부르기':'그림자 짐승 부르기는 혼자 움직이되 믿을 수 있는 동행을 곁에 두려는 사람에게 맞는다.',
+ '짧은 순간이동':'짧은 순간이동은 필요한 자리를 정확히 판단하고 바로 옮기는 결단력이 핵심이다.',
+ '물건 수납(보이지 않는 공간)':'보이지 않는 수납은 필요한 것을 미리 챙겨 두는 준비성이 있어야 빛을 본다.',
+ '게이트 위치 감지':'게이트 위치 감지는 남이 정한 길보다 스스로 길을 찾는 사람에게 열린다.',
+ '시간 늦추기':'시간 늦추기는 급한 순간에도 한 번 더 보려는 침착함에서 나온다.',
+ '행운':'행운은 해 볼 만한 일에 기꺼이 발을 내딛는 사람 편에 선다.',
+ '운명 엿보기':'운명 엿보기는 선택의 결과를 멀리까지 따져 보는 사람에게 깃든다.',
+ '꿈 속 걷기':'꿈 속 걷기는 자기 안의 감정과 기억을 오래 들여다보는 내면형에게 맞는다.',
+ '그림자에 녹아들기':'그림자에 녹아들기는 드러날 때와 숨을 때를 스스로 고르는 사람의 힘이다.',
+ '망자와 대화':'망자와 대화는 남들이 외면한 질문을 끝까지 붙드는 사람에게 열린다.',
+ '저주':'저주는 정면 승부 대신 천천히 판을 기울이는 인내심이 필요하다.',
+ '시체 조종':'시체 조종은 감정에 휩쓸리지 않고 냉정하게 수단을 고르는 사람에게 맞는다.',
+ '칼날 같은 손톱':'칼날 같은 손톱은 도구 없이도 스스로 해결하려는 자립심에서 자라난다.',
+ '비늘 피부':'비늘 피부는 피할 수 없는 충격 앞에서도 자리를 지키는 사람에게 깨어난다.',
+ '빠른 회복':'빠른 회복은 넘어져도 다시 일어나는 회복탄력성이 그대로 힘이 된 것이다.',
+ '짐승의 눈':'짐승의 눈은 어둠 속에서도 경계를 늦추지 않는 감각형에게 맞는다.'
+};
+const LINE_GROUP={투기:0,변이:0,감응:0,원소:1,생명:1,연성:1,마도:2,신성:2,소환:2,정신:3,사령:3,공간:4,특이:4};
+const FIT_BRIDGE={
+ 독립:['몸 하나로 완결되는 힘이라, 남에게 기대지 않고 스스로 판단하는 당신의 방식과 잘 맞는다.','재료와 자연을 다루는 힘은 혼자 몰두할 시간이 필요하다. 자기 속도를 지키는 당신에게 유리하다.','마력과 계약은 기준이 분명한 사람이 흔들림 없이 다룬다. 당신의 독립성이 그 기준이 된다.','마음과 죽음을 다루는 힘은 휩쓸리지 않는 거리감이 필요하다. 한발 떨어져 보는 당신에게 맞는 자리다.','규칙 밖에서 움직이는 힘이라, 자기 길을 직접 고르는 당신의 성향과 닮아 있다.'],
+ 열정:['생각과 동시에 몸이 먼저 나가는 당신에게, 몸으로 쓰는 힘은 가장 빨리 손에 익는다.','원소와 생명은 감정의 온도에 반응한다. 마음이 쉽게 뜨거워지는 당신에게 힘이 잘 따라온다.','마력과 계약은 강한 의지에 응답한다. 하고 싶은 일이 분명한 당신의 열의가 힘의 연료가 된다.','마음에 닿는 힘은 상대를 향한 관심이 클수록 깊어진다. 사람에게 먼저 다가가는 당신에게 맞다.','순간을 붙잡는 힘이라, 기회 앞에서 망설이지 않는 당신의 결단력과 맞물린다.'],
+ 신중:['몸을 쓰는 힘일수록 언제 쓰지 않을지가 중요하다. 한 번 더 살피는 당신은 그 판단에 강하다.','자연과 물질은 성질을 정확히 알아야 다룰 수 있다. 꼼꼼히 확인하는 습관이 그대로 실력이 된다.','마력과 계약은 작은 실수가 큰 대가로 돌아온다. 신중한 당신이라 안심하고 맡길 수 있는 힘이다.','마음과 망자를 다루는 힘은 선을 지키는 사람에게만 안전하다. 조심스러운 당신에게 어울리는 이유다.','시간과 공간을 비트는 힘은 결과를 미리 따져 보는 사람이 가장 잘 쓴다.'],
+ 전략:['힘을 언제 어디에 쓸지 계산하는 당신에게, 몸의 힘은 정확한 한 수로 바뀐다.','재료와 원소를 조합하는 힘은 순서와 조건을 짜는 당신의 사고방식과 그대로 겹친다.','마법진과 계약은 설계가 절반이다. 미리 판을 그려 두는 당신에게 유리한 계열이다.','정보는 가장 강한 무기다. 마음과 기억에 닿는 힘은 판을 읽는 당신의 장기를 넓혀 준다.','위치와 확률을 바꾸는 힘은 다음 수를 그리는 당신에게 선택지를 하나 더 늘려 준다.'],
+ 협력:['몸을 쓰는 힘은 동료 곁에서 가장 빛난다. 빈자리를 메우는 당신은 그 자리를 정확히 안다.','키우고 고치는 힘은 남을 위해 쓸 때 오래 간다. 함께하는 사람을 먼저 생각하는 당신에게 맞다.','지키고 부르는 힘은 혼자보다 여럿일 때 의미가 커진다. 동료를 챙기는 당신의 성향과 맞물린다.','마음에 닿는 힘은 상대를 이해하려는 사람에게 열린다. 남의 사정을 먼저 살피는 당신에게 어울린다.','거리를 줄이는 힘은 도움이 필요한 사람에게 닿는 시간을 줄여 준다. 곁을 지키려는 당신에게 맞다.']
+};
+const COMPLEMENT={
+ 독립:'자기 길을 가는 당신과는 결이 다른 힘이라, 오히려 동료와 손발을 맞출 계기가 되어 준다.',
+ 열정:'앞서 나가는 당신과는 결이 다른 힘이라, 오히려 그 속도에 균형을 잡아 준다.',
+ 신중:'조심스러운 당신과는 결이 다른 힘이라, 오히려 결정적인 순간에 한 걸음 더 내딛게 해 준다.',
+ 전략:'계산이 앞서는 당신과는 결이 다른 힘이라, 오히려 계획 밖의 상황에서 버팀목이 되어 준다.',
+ 협력:'남을 먼저 챙기는 당신과는 결이 다른 힘이라, 오히려 당신 자신을 지킬 수단이 되어 준다.'
+};
+const PERSONA_ORDER=['열정','신중','전략','협력','독립'];
+function profileFor(answers,line,index,scores){
+ const picks=answers.map((a,i)=>QUESTIONS[i][1][a]);
+ const frequency={};
+ for(const p of picks)frequency[p[3]]=(frequency[p[3]]||0)+1;
+ const tags=abilityTraits[line][index];
+ const strongest=(scores[tags[1]]||0)>(scores[tags[0]]||0)?tags[1]:tags[0];
+ const fit=p=>(p[1][0]===line?4:p[1].includes(line)?2:0)+(p[2].includes(strongest)?2:0);
+ const support=k=>picks.reduce((sum,p)=>sum+(p[3]===k?fit(p):0),0);
+  const ap=ABILITY_PERSONA[LINES[LCODE[line]].ab[index]],pf=k=>ap.includes(k)?2-ap.indexOf(k):0;
+ const kinds=Object.keys(frequency).sort((a,b)=>frequency[b]-frequency[a]||pf(b)-pf(a)||support(b)-support(a));
+ const [main,second]=kinds;
+ const combined=second && frequency[second]>=frequency[main]-1;
+ const key=[main,second].sort().join('/');
+ const [headline,opening]=combined?BLENDS[key]:PERSONALITY[main];
+ const where=picks.map((p,i)=>i).sort((a,b)=>fit(picks[b])-fit(picks[a]));
+ const first=where.find(i=>picks[i][3]===main);
+ const other=where.find(i=>i!==first && picks[i][3]===(second||main));
+ const evidence=[first,other].sort((a,b)=>a-b).map(i=>MOMENTS[i][answers[i]]+'.').join(' ');
+ const ability=LINES[LCODE[line]].ab[index];
+ const other2=tags[0]===strongest?tags[1]:tags[0];
+ const runner=[...TRAIT_ORDER].filter(t=>t!==strongest).sort((a,b)=>(scores[b]||0)-(scores[a]||0)||(b===other2)-(a===other2))[0];
+ const [typeName,typeText]=TRAIT_PAIRS[[strongest,runner].sort((a,b)=>TRAIT_ORDER.indexOf(a)-TRAIT_ORDER.indexOf(b)).join('')];
+ const direct=ABILITY_PERSONA[ability].includes(main)||(combined&&ABILITY_PERSONA[ability].includes(second));
+ const fitType=direct?'직접 적합':'보완형 적합';
+ const fitText=ABILITY_WHY[ability]+' '+(direct?FIT_BRIDGE[main][LINE_GROUP[LCODE[line]]]:COMPLEMENT[main]);
+ const reason=typeName+'. '+typeText+' '+fitText;
+ const spread=PERSONA_ORDER.map(k=>[k,frequency[k]||0]).sort((a,b)=>b[1]-a[1]);
+ return {main,second:combined?second:null,frequency,headline,opening,evidence,typeName,typeText,fitType,fitText,spread,reason,advice:PERSONALITY[main][2]};
+}
+function renderReading(p){
+ return `<section class="reading"><h3>당신에게 이 능력을 추천하는 이유</h3><h4>${p.headline}</h4><p>${p.opening}</p><p>${p.evidence}</p><dl class="analysis"><div><dt>성향 유형</dt><dd><b>${p.typeName}</b>${p.typeText}</dd></div><div><dt>능력 적합도</dt><dd><b>${p.fitType}</b>${p.fitText}</dd></div><div><dt>성향 분포</dt><dd><ul class="spread">${p.spread.map(([k,n])=>`<li><span>${k}</span><i style="--w:${n*10}%"></i><em>${n}/10</em></li>`).join('')}</ul></dd></div></dl><h5>동료와 함께할 때</h5><p>${p.advice}</p></section>`;
+}
+</script><script>
+const $=id=>document.getElementById(id);
+const rankNames=['첫 각성','기초를 익힌 각성자','길드가 신뢰하는 각성자','공략대의 핵심','이름난 강자','나라를 대표하는 강자','대륙의 전설'];
+const answers=[];
+let step=0,cardFile=null;
+function goTop(){window.scrollTo(0,0);(document.querySelector('.quiz-page .qmeta')||document.querySelector('#app h1,#app h2'))?.focus({preventScroll:true})}
+let travelerName='';
+function recordTitle(){return travelerName?travelerName+'의 각성 기록':'나의 각성 기록'}
+function home(){
+ $('app').innerHTML=`<div class="home"><div><p class="kicker">에스테라 · 성향 테스트</p><h1 tabindex="-1">나의 각성<br> 기록</h1><p class="lead">처음 발을 들인 마을, 풀밭 한가운데 열린 하얀 문. 하루 동안 내린 열 번의 선택이 당신에게 어울리는 힘을 깨운다.</p><form id="startForm"><label class="traveler-label" for="travelerName">기록에 남길 이름 <small>(선택)</small></label><input id="travelerName" maxlength="12" type="text" placeholder="이름 또는 별명"><button type="submit" class="primary" id="start">나의 능력 알아보기</button></form><p class="meta">10문항 · 약 3분</p></div><div class="plate" aria-hidden="true">${ROSE}</div></div>`;
+ $('travelerName').value=travelerName; $('startForm').onsubmit=e=>{e.preventDefault();travelerName=$('travelerName').value.trim();answers.length=0;step=0;question()};goTop();
+}
+function question(){
+ const [text,opts,place,prompt]=QUESTIONS[step];
+ const echoes={
+  2:answers[1]===2?'혼자 백문을 넘었다. 조금 앞서 걷던 일행과 길이 합쳐졌다.':'광장에서 만난 모험가와 나란히 백문을 넘었다.',
+  4:answers[3]===3?'마차를 뒤로하고 먼저 돌방에 닿았다. 잠시 뒤 다른 모험가들도 도착했다.':'마차가 진흙에서 빠져나왔다. 마부를 배웅하고 다른 모험가들과 던전 안쪽으로 향했다.',
+  5:['옆구리를 노린 한 수에 뿔사슴의 걸음이 흐트러졌다.','뒤쪽 길을 지키던 내게 동료들이 손을 들어 보였다. 모두 무사하다는 신호였다.','기둥 너머에서 동료가 손을 들어 보였다. 시선을 끌어 준 덕에 빈틈을 잡았다는 뜻이었다.','몇 번의 돌진을 지켜본 덕에, 마지막에는 놈이 어디서 멈출지 알 수 있었다.'][answers[4]],
+  7:answers[6]===3?'혼자 저녁을 마치고 쉬는데, 여관 앞에서 익숙한 목소리가 들렸다.':'식사를 마치고 여관으로 돌아오는 길에 소란이 들렸다.',
+  9:['강가에서 헤어진 뒤에도, 먼저 꺼낸 내 말과 동료의 미소가 자꾸 떠올랐다.','나란히 걸을 때 들었던 강물 소리가 여관까지 따라온 듯했다.','내일 아침 식사 약속을 떠올리며 방으로 올라왔다.','동료와 인사를 나누고 혼자 조용한 복도를 걸었다.'][answers[8]]
+ };
+ $('app').innerHTML=`<div class="page quiz-page"><div class="qmeta" tabindex="-1"><span>${place}</span><span>${step+1} / ${QUESTIONS.length}</span></div><div class="track"><i style="width:${100*(step+1)/QUESTIONS.length}%"></i></div><div class="scene">${echoes[step]?`<p class="scene-echo">${echoes[step]}</p>`:''}<p class="scene-body">${text}</p></div><div class="ask"><span class="ask-mark" aria-hidden="true">✧</span><h2 class="scene-title" tabindex="-1">${prompt}</h2></div><div class="answers">${opts.map((o,i)=>`<button aria-pressed="${answers[step]===i}"><span class="opt-no" aria-hidden="true">${'ABCD'[i]}</span><span class="opt-text">${o[0]}</span></button>`).join('')}</div><div class="quiz-foot"><button class="link" id="back">← 이전으로</button></div></div>`;
+ document.querySelectorAll('.answers button').forEach((button,i)=>button.onclick=()=>{answers[step]=i;if(step===QUESTIONS.length-1)finish();else{step++;question()}});
+ $('back').onclick=()=>{if(step){step--;question()}else home()};goTop();
+}
+function score(seq){
+ const lines={},traits={},persona={};
+ seq.forEach((a,i)=>{const pick=QUESTIONS[i][1][a];persona[pick[3]]=(persona[pick[3]]||0)+1;[...pick[1]].forEach((tag,j)=>lines[tag]=(lines[tag]||0)+(j?1:2));for(const tag of pick[2])traits[tag]=(traits[tag]||0)+1});
+ // 대표 성격(동점이면 모두)에 맞는 능력만 후보로 삼고, 그 안에서 계열·성향 점수로 고른다.
+ const top=Math.max(...Object.values(persona)),mains=Object.keys(persona).filter(k=>persona[k]===top);
+ let best=null;
+ for(const code in LCODE){
+  LINES[LCODE[code]].ab.forEach((ab,i)=>{
+   const ap=ABILITY_PERSONA[ab];
+   if(!mains.some(k=>ap.includes(k)))return;
+   const w=abilityTraits[code][i];
+   const sc=(lines[code]||0)+2*(traits[w[0]]||0)+(traits[w[1]]||0)+(mains.includes(ap[0])?3:0)+ap.reduce((t,k)=>t+(persona[k]||0)*.5,0);
+   if(!best||sc>best.sc)best={sc,line:code,index:i};
+  });
+ }
+ return {line:best.line,index:best.index,traits};
+}
+function rollRank(){let n=Math.random()*100;for(const [lv,weight] of LV_W){n-=weight;if(n<0)return lv}return 7}
+const LINE_THEMES={
+ "투기": {
+  "dark": "#5a2d14",
+  "light": "#f8efea",
+  "glow": "#eac7b3",
+  "accent": "#d07a4a"
+ },
+ "원소": {
+  "dark": "#143a5a",
+  "light": "#eaf2f8",
+  "glow": "#b4d1e9",
+  "accent": "#6aa6d8"
+ },
+ "감응": {
+  "dark": "#1f4f45",
+  "light": "#ecf6f4",
+  "glow": "#bde0d9",
+  "accent": "#5db7a4"
+ },
+ "신성": {
+  "dark": "#5b4613",
+  "light": "#f8f4ea",
+  "glow": "#eadab3",
+  "accent": "#d9b765"
+ },
+ "마도": {
+  "dark": "#1b1955",
+  "light": "#ecebf7",
+  "glow": "#bab8e5",
+  "accent": "#8a87d6"
+ },
+ "생명": {
+  "dark": "#364b23",
+  "light": "#f1f5ed",
+  "glow": "#ceddc0",
+  "accent": "#86ad62"
+ },
+ "연성": {
+  "dark": "#4e3a20",
+  "light": "#f5f2ed",
+  "glow": "#dfd1be",
+  "accent": "#b89466"
+ },
+ "정신": {
+  "dark": "#4c1d51",
+  "light": "#f5ecf6",
+  "glow": "#debbe2",
+  "accent": "#c27bc9"
+ },
+ "소환": {
+  "dark": "#1c4a52",
+  "light": "#ecf5f6",
+  "glow": "#bbdde2",
+  "accent": "#6fb9c6"
+ },
+ "공간": {
+  "dark": "#1e2c50",
+  "light": "#eceff6",
+  "glow": "#bcc6e1",
+  "accent": "#a3b2d8"
+ },
+ "특이": {
+  "dark": "#3d3a31",
+  "light": "#f2f1f0",
+  "glow": "#d1d0cc",
+  "accent": "#d8d3c6"
+ },
+ "사령": {
+  "dark": "#56181f",
+  "light": "#f7ebec",
+  "glow": "#e6b7bd",
+  "accent": "#b23a48"
+ },
+ "변이": {
+  "dark": "#274731",
+  "light": "#eef4f0",
+  "glow": "#c4d9cb",
+  "accent": "#5f9a72"
+ }
+};
+function drawCard(ability,line,rank,profile){
+ const theme=LINE_THEMES[line],c=$('card'),g=c.getContext('2d'),w=c.width;
+ const blocks=[
+  ['나의 성격',profile.opening],
+  ['이 능력이 어울리는 이유',profile.reason],
+  ['동료와 함께할 때',profile.advice]
+ ];
+ const left=65,bodyFont='32px "Malgun Gothic", sans-serif';
+ g.font=bodyFont;
+ function wrap(text){
+  const lines=[];let row='';
+  for(const word of text.split(' ')){
+   const next=row?row+' '+word:word;
+   if(row&&g.measureText(next).width>w-left*2){lines.push(row);row=word}else row=next;
+  }
+  if(row)lines.push(row);return lines;
+ }
+ const laidOut=blocks.map(([label,body])=>[label,wrap(body)]);
+ c.height=448+laidOut.reduce((h,[,lines])=>h+89+lines.length*49,0)+40;
+ g.fillStyle=theme.dark;g.fillRect(0,0,w,c.height);
+ g.strokeStyle=theme.glow;g.strokeRect(22,22,w-44,c.height-44);
+ function text(str,x,y,size,color,bold=false,max=w-2*left){
+  g.fillStyle=color;g.font=(bold?'700 ':'400 ')+size+'px "Malgun Gothic", sans-serif';g.fillText(str,x,y,max);
+ }
+ text('ESTERA   /   '+recordTitle(),left,90,26,theme.glow);
+ text('나의 능력',left,167,24,theme.glow);text(ability,left,234,55,theme.light,true);
+ text('나의 계열',left,302,23,theme.glow);text(line+' 계열',left,353,37,theme.light,true);
+ text('나의 계위',w/2,302,23,theme.glow);text(rank+'계 / 7계',w/2,353,37,theme.light,true);
+ text(profile.headline,left,428,39,theme.light,true);
+ let y=448;
+ for(const [label,lines] of laidOut){
+  g.beginPath();g.moveTo(left,y+14);g.lineTo(w-left,y+14);g.stroke();
+  text(label,left,y+57,25,theme.glow,true);y+=105;
+  for(const line of lines){text(line,left,y,32,theme.light);y+=49}
+  y-=16;
+ }
+}
+function finish(){
+ const {line,index,traits}=score(answers),name=LCODE[line],ability=LINES[name].ab[index],rank=rollRank();
+ const profile=profileFor(answers,line,index,traits),read=renderReading(profile);
+ $('app').innerHTML=`<div class="page result-page"><header class="result-summary"><h2 tabindex="-1">나의 각성 기록</h2><p><b>${rank}계</b> / 7계 · ${rankNames[rank-1]}</p></header><div class="gift-grid"><section class="gift-box personal"><h3>나의 능력</h3><strong>${ability}</strong><p>${GIFT_USE[ability]}</p></section><section class="gift-box"><h3>나의 계열</h3><strong>${name} 계열</strong><p>${LINES[name].d}</p></section></div>${read}<button class="link" id="resultGuide">다른 계열과 계위 살펴보기</button><section class="share-block"><h3>나의 각성 카드</h3><canvas id="card" class="card-preview" width="900" height="1080" role="img" aria-label="${name} 계열, ${ability}, ${rank}계 결과 카드"></canvas><div class="actions"><button class="primary" id="share" disabled>이미지 공유하기</button><button class="secondary" id="save" disabled>PNG 저장</button><button class="link" id="again">다시 해보기</button></div><p class="status" id="status" role="status"></p></section></div>`;
+ document.querySelector('.result-summary h2').textContent=recordTitle();
+ const surface=document.querySelector('.result-page');
+ for(const [key,color] of Object.entries(LINE_THEMES[name]))surface.style.setProperty('--result-'+key,color);
+ guideResult={rank,name};$('resultGuide').onclick=showGuide;$('again').onclick=home;
+ const card=$('card');
+ drawCard(ability,name,rank,profile);
+ card.setAttribute('aria-label',recordTitle()+'. '+name+' 계열, '+ability+', '+rank+'계. '+profile.headline+'. '+profile.opening+' '+profile.reason+' '+profile.advice);
+ cardFile=null;
+ card.toBlob(blob=>{
+  if(!card.isConnected)return;
+  if(!blob){$('status').textContent='이미지를 만들지 못했습니다. 다시 시도해 주세요.';return}
+  cardFile=new File([blob],'에스테라-'+ability+'.png',{type:'image/png'});$('save').disabled=false;$('share').disabled=false;
+ },'image/png');
+ $('save').onclick=download;$('share').onclick=async()=>{
+ if(!cardFile)return;
+ const data={files:[cardFile]};
+ if(navigator.canShare?.(data)){try{await navigator.share(data);return}catch(e){if(e.name==='AbortError')return}}
+ download();
+ };goTop();
+}
+function download(){if(!cardFile)return;const url=URL.createObjectURL(cardFile),a=document.createElement('a');a.href=url;a.download=cardFile.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);$('status').textContent='PNG를 저장해 원하는 곳에 공유하세요.'}
+// These groups describe what the powers act on.
+const powerGroups=[
+ ['몸과 감각','몸을 쓰거나 감각을 넓히는 힘',['투기','변이','감응']],
+ ['자연과 물질','원소와 생명, 재료를 다루는 힘',['원소','생명','연성']],
+ ['마력과 계약','마력이나 신성한 힘을 쓰거나 존재를 부르는 힘',['마도','신성','소환']],
+ ['정신과 영혼','마음과 기억, 망자에게 닿는 힘',['정신','사령']],
+ ['공간과 특이 현상','거리와 시간 등 세계의 법칙에 관여하는 힘',['공간','특이']]
+];
+let guideResult=null;
+const guideDescriptions={
+ 투기:'몸과 무기에 기운을 실어 힘과 속도를 끌어올린다.',
+ 원소:'불과 물처럼 자연을 이루는 원소의 힘을 다룬다.',
+ 감응:'감각을 예민하게 벼려 숨은 기척과 작은 변화까지 읽는다.',
+ 신성:'신성한 힘으로 상처를 치유하고 동료를 보호한다.',
+ 마도:'순수한 마력을 모아 쏘거나 마법진에 담는다.',
+ 생명:'동식물의 생명력을 다루고 다른 생물과 감각을 나눈다.',
+ 연성:'재료의 성질과 형태를 바꿔 물건을 만들거나 고친다.',
+ 정신:'사람의 마음과 기억, 감각에 영향을 준다.',
+ 소환:'정령이나 마수와 계약을 맺고 그 힘을 빌린다.',
+ 공간:'장소와 장소 사이의 거리, 물건이 머무는 공간을 다룬다.',
+ 특이:'시간과 운명, 꿈처럼 보통의 계열로 설명하기 어려운 힘을 다룬다.',
+ 사령:'망자와 소통하고 죽음에 깃든 힘을 다룬다.',
+ 변이:'자기 몸의 일부를 마수처럼 변화시킨다.'
+};
+function powerCard(name,selected){
+ const theme=LINE_THEMES[name];
+ const abilities=LINES[name].ab.map((ability,i,list)=>`<span class="ability-name">${ability}${i+1<list.length?',':''}</span>`).join(' ');
+ return `<article class="power-card${selected?' is-mine':''}" style="--card-tint:${theme.light};--card-ink:${theme.dark};--card-accent:${theme.accent}"><h5>${name}${selected?'<small class="mine">내 결과</small>':''}</h5><div class="power-body"><p>${guideDescriptions[name]}</p><dl><dt>능력</dt><dd>${abilities}</dd></dl></div></article>`;
+}
+function showGuide(){
+ const current=$('resultGuide')?guideResult:null;
+ const marker='<small class="mine">내 결과</small>';
+ $('glossary').innerHTML=`<div class="guide-switch" role="group" aria-label="살펴볼 내용"><button id="showRanks" aria-pressed="true" aria-controls="rankPanel">계위 그래프</button><button id="showLines" aria-pressed="false" aria-controls="linePanel">계열 도감</button></div>
+ <section id="rankPanel"><h3>힘의 숙련도</h3><p>막 각성한 1계부터 대륙의 전설로 불리는 7계까지. 테스트의 계위는 무작위로 정해집니다.</p><ol class="rank-scale">${rankNames.map((v,i)=>`<li class="${current?.rank===i+1?'is-mine':''}"><b>${i+1}계</b><div><div class="rank-name">${v} ${current?.rank===i+1?marker:''}</div><div class="rank-track" aria-hidden="true"><i style="width:${(i+1)/7*100}%"></i></div></div></li>`).join('')}</ol></section>
+ <section id="linePanel" hidden><h3>열세 가지 힘</h3>${powerGroups.map(([title,description,names])=>`<section class="power-group"><h4>${title}</h4><p>${description}</p><div class="power-grid">${names.map(n=>powerCard(n,current?.name===n)).join('')}</div></section>`).join('')}</section>`;
+ function toggle(ranks){
+  $('rankPanel').hidden=!ranks;$('linePanel').hidden=ranks;
+  $('showRanks').setAttribute('aria-pressed',String(ranks));$('showLines').setAttribute('aria-pressed',String(!ranks));
+ }
+ $('showRanks').onclick=()=>toggle(true);$('showLines').onclick=()=>toggle(false);
+ $('guide').showModal();$('guide').scrollTop=0;
+}
+$('guideBtn').onclick=showGuide;$('closeGuide').onclick=()=>$('guide').close();home();
+
+</script></body></html>
